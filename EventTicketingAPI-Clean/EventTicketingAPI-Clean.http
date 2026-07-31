@@ -1,0 +1,6 @@
+@EventTicketingAPI_Clean_HostAddress = http://localhost:5297
+
+GET {{EventTicketingAPI_Clean_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

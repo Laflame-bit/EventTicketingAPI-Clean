@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "ocCwUKvieW1VPeUUtyZePk7oo3u1g9rz0isyZZnisX0=",
+  "Source": "EventTicketingAPI-Clean",
+  "BasePath": "_content/EventTicketingAPI-Clean",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
